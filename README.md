@@ -9,7 +9,7 @@ Focused server-side examples for building Claude Opus 4.8 reasoning, coding, and
 
 Claude Opus 4.8 is useful when teams need stronger reasoning, complex code review, long-form analysis, and agent tasks where quality matters more than minimum latency.
 
-[Model Page](https://poyo.ai/models/claude-opus-4-8) | [Docs](https://docs.poyo.ai/api-manual/chat-series/claude-messages) | [Get API Key](https://poyo.ai/dashboard/api-key) | [Pricing](https://poyo.ai/pricing) | [Main Examples](https://github.com/PoyoAPI/poyo-examples)
+[Try on PoYo](https://poyo.ai/models/claude-opus-4-8) | [Get API Key](https://poyo.ai/dashboard/api-key) | [Docs](https://docs.poyo.ai/api-manual/chat-series/claude-messages) | [Pricing](https://poyo.ai/pricing) | [Main Examples](https://github.com/PoyoAPI/poyo-examples)
 
 ## What This Repo Covers
 
